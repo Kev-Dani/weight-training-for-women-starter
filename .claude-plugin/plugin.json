@@ -1,0 +1,18 @@
+{
+  "name": "weight-training-for-women-starter",
+  "displayName": "Weight Training for Women - Free Starter",
+  "version": "1.0.0",
+  "description": "A clear, friendly, evidence-based introduction to weight training for women. Informed by the personal experience of its creators, who are not doctors. Educational information only, not medical advice.",
+  "author": {
+    "name": "Kev-Dani"
+  },
+  "repository": "https://github.com/Kev-Dani/weight-training-for-women-starter",
+  "supportUrl": "https://github.com/Kev-Dani/weight-training-for-women-starter/issues",
+  "keywords": [
+    "weight training",
+    "women's fitness",
+    "strength training",
+    "muscle",
+    "beginner"
+  ]
+}
